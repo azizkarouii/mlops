@@ -45,7 +45,7 @@ class Client(BaseModel):
 
 @app.get("/health")
 def health():
-    return {"status": "ko"}
+    return {"status": "ok"}
 
 
 # ===== 7. Route /predict : effectuer une prédiction =====
